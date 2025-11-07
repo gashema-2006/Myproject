@@ -1,0 +1,1 @@
+console.log("Emmy Star Fashion Website irakoranye neza!");
